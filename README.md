@@ -2,7 +2,7 @@
 
 Understand and write plain-language agreements. Use when signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. Covers scope, deliverables, payment, timeline, ownership and exit; read every clause that survives termination; unlimited revisions, liability and IP transfer hide in boring; ambiguity favours whoever wrote it. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/plain-contracts
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -47,7 +45,7 @@ Use plain-contracts when signing client, vendor, partnership or employment terms
 
 **Who:** Anyone doing this work with an AI agent, especially when signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Scope, deliverables, payment, timeline, ownership and exit: the five that matter. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Scope, deliverables, payment, timeline, ownership and exit: the five that matter. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -68,22 +66,22 @@ Read it top to bottom. Each box in plain contracts must leave evidence the next 
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are signing client, vendor, partnership or employment terms, or drafting simple contracts without a lawyer for routine work. A careful run:
 
-1. Scope, deliverables, payment, timeline, ownership and exit: the five that matter.
-2. Read every clause that survives termination; those outlive the relationship.
-3. Unlimited revisions, liability and IP transfer hide in boring paragraphs.
-4. Ambiguity favours whoever wrote it; clarify in writing before signing.
-5. Keep signed copies organised with dates and versions.
-6. High value or unusual terms get a real lawyer; this skill is not legal advice.
+1. Scope, deliverables, payment, timeline, ownership and exit: the five that matter.. Evidence noted before moving on.
+2. Read every clause that survives termination; those outlive the relationship.. Evidence noted before moving on.
+3. Unlimited revisions, liability and IP transfer hide in boring paragraphs.. Evidence noted before moving on.
+4. Ambiguity favours whoever wrote it; clarify in writing before signing.. Evidence noted before moving on.
+5. Keep signed copies organised with dates and versions.. Evidence noted before moving on.
+6. High value or unusual terms get a real lawyer; this skill is not legal advice.. Evidence noted before moving on.
 
-The output is the plain contracts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the plain-contracts result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Verbal agreements are worth the memory of the angrier party.
-- If a clause would embarrass them read aloud, negotiate it.
-- Teach the reflex: five terms clear, exit read, copies kept.
+- Ignoring this rule: verbal agreements are worth the memory of the angrier party.
+- Ignoring this rule: if a clause would embarrass them read aloud, negotiate it.
+- Ignoring this rule: teach the reflex: five terms clear, exit read, copies kept.
 
 ## Finish checklist
 
@@ -101,13 +99,13 @@ The output is the plain contracts result plus its evidence trail: checked, chang
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 601 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 600 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for plain contracts: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -132,9 +130,9 @@ You get at the end: the plain contracts work finished, proof it was checked live
 
 ## Common mistakes
 
-- Verbal agreements are worth the memory of the angrier party.
-- If a clause would embarrass them read aloud, negotiate it.
-- Teach the reflex: five terms clear, exit read, copies kept.
+- Rushing past step 1 (scope, deliverables, payment, timeline, ownership and exit: the five that matter.) because the output already looks finished.
+- Rushing past step 2 (read every clause that survives termination; those outlive the relationship.) because the output already looks finished.
+- Rushing past step 3 (unlimited revisions, liability and IP transfer hide in boring paragraphs.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -152,10 +150,6 @@ Stop before the damage spreads. For plain-contracts, first protect what cannot b
 
 Pair plain-contracts with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
